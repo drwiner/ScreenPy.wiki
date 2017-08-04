@@ -2,7 +2,7 @@ Welcome to the ScreenPy wiki!
 
 
 
-Screenplay genre: number of films, avg number of master headings (\textit{msegs}), avg number of segments (\textit{segs}), avg subset of segments which have shot heading (\textit{headings}), avg subset of segments which are speaker (\textit{speakers}), avg number of headings which have a shot type (\textit{has shot}), avg number of headings which have subject (\textit{has subj}), and avg number of headings which have a time of day (\textit{has tod}).
+Screenplay genre: number of films, avg number of master headings (msegs), avg number of segments (segs), avg subset of segments which have shot heading (headings), avg subset of segments which are speaker (speakers), avg number of headings which have a shot type (has shot), avg number of headings which have subject (has subj), and avg number of headings which have a time of day (has tod).
 
 |	GENRE	|	FILMS	|	msegs	|	segs	|	headings	|	speakers	|	has shot	|	has subj	|	has tod	|
 |	---------	|	---------	|	---------	|	---------	|	---------	|	---------	|	---------	|	---------	|	---------	|
