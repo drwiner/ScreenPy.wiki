@@ -1,6 +1,6 @@
 Welcome to the ScreenPy wiki!
 
-ScreenPy parses raw screenplays. The following table are the stats for a corpus of screenplays extracted from IMSDb ([IMSDb](www.imsdb.com))
+ScreenPy parses raw screenplays. The following table are the stats for a corpus of screenplays extracted from [IMSDb](www.imsdb.com)
 
 Screenplay genre: number of films, avg number of master headings (msegs), avg number of segments (segs), avg subset of segments which have shot heading (headings), avg subset of segments which are speaker (speakers), avg number of headings which have a shot type (has shot), avg number of headings which have subject (has subj), and avg number of headings which have a time of day (has tod).
 
